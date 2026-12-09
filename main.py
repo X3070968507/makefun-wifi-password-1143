@@ -4,7 +4,7 @@ import os
 # the sticky note under the router loses to Dad every time.
 ENTRY = (
     "Dad changed our Wi-Fi password to 'password123' because the "
-    "sticky note with the real one kept falling off the router."
+    "sticky note with the real password kept falling off the router."
 )
 
 
